@@ -4,7 +4,7 @@
 
 I enjoy taking an idea from an early question to a product people can use. My background is in backend engineering—designing APIs, integrating services, and keeping production systems healthy—but my curiosity often takes me across the stack, from data models to interfaces.
 
-I’ve spent more than seven years building software with **Python, Django, TypeScript, Node.js, React, and PostgreSQL**. Along the way, I’ve led a small engineering team, worked with remote teams, and learned to value thoughtful technical decisions as much as shipping.
+I’ve spent more than seven years building software with **Python, Django, TypeScript, Node.js, React, PostgreSQL, and AWS**. Along the way, I’ve led a small engineering team, worked with remote teams, and learned to value thoughtful technical decisions as much as shipping.
 
 ## Things I've built
 
